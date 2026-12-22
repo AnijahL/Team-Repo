@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="compare.css">
+</head>
+<body>
+<nav>
+    <div class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="../Facts/facts.html">Facts</a>
+        <a href="../People/people.html">People</a>
+        <a href="../Products/products.html">Products</a>
+        <a href="../Compare/compare.html">Comparison</a>
+    </div>
+</nav>    
+
+
+<div id="title-box">
+    <h1 id="title">Netflix vs HBO Max</h1>
+</div>
+
+<div id="compare-container">
+    <div id="compare-nav">
+        <button class="compare-info" onclick="handle_click('price')">Price</button>
+        <button class="compare-info" onclick="handle_click('video')">Video</button>
+        <button class="compare-info" onclick="handle_click('features')">Features</button>
+        <button class="compare-info" onclick="handle_click('shows')">Shows</button>
+        <button class="compare-info" onclick="handle_click('company')">Company</button>
+    </div>
+
+    <div id="compare-info">
+        <div id="title-container">
+            <h1 class="chart-title">Pick a category</h1>
+        </div>
+
+        <div id="price-container">
+            <h1 class="chart-title">Price</h1>
+            <table>
+                <thead><tr><th>Topic</th><th>Netflix</th><th>HBO Max</th><th>Better</th></tr></thead>
+                <tbody id="price-rows"></tbody>
+            </table>
+        </div>
+
+        <div id="video-container">
+            <h1 class="chart-title">Video and Sound</h1>
+            <table>
+                <thead><tr><th>Topic</th><th>Netflix</th><th>HBO Max</th><th>Better</th></tr></thead>
+                <tbody id="video-rows"></tbody>
+            </table>
+        </div>
+
+        <div id="features-container">
+            <h1 class="chart-title">Features</h1>
+            <table>
+                <thead><tr><th>Topic</th><th>Netflix</th><th>HBO Max</th><th>Better</th></tr></thead>
+                <tbody id="features-rows"></tbody>
+            </table>
+        </div>
+
+        <div id="shows-container">
+            <h1 class="chart-title">Shows and Movies</h1>
+            <table>
+                <thead><tr><th>Topic</th><th>Netflix</th><th>HBO Max</th><th>Better</th></tr></thead>
+                <tbody id="shows-rows"></tbody>
+            </table>
+        </div>
+
+        <div id="company-container">
+            <h1 class="chart-title">Company</h1>
+            <table>
+                <thead><tr><th>Topic</th><th>Netflix</th><th>HBO Max</th><th>Better</th></tr></thead>
+                <tbody id="company-rows"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="compare.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "p1-details",
+    "company": "netflix",
+    "answers": [
+      "Ted Sarandos",
+      "Co-CEO",
+      "Ted helps lead the whole company. He has long focused on shows and movies. He shares the top job with Greg Peters.",
+      "He shaped Netflix's move into original content. That helped Netflix rely less on other studios. His decisions still affect what members can watch."
+    ]
+  },
+  {
+    "id": "p2-details",
+    "company": "netflix",
+    "answers": [
+      "Greg Peters",
+      "Co-CEO",
+      "Greg helps lead the company with Ted Sarandos. He has a background in product and business work. He focuses on how Netflix operates and grows.",
+      "He helped build partnerships around the world. He also supported the move into advertising. These efforts give Netflix more ways to earn money."
+    ]
+  },
+  {
+    "id": "p3-details",
+    "company": "netflix",
+    "answers": [
+      "Bela Bajaria",
+      "Chief Content Officer",
+      "Bela oversees Netflix's shows and movies. Her teams work with creators in many countries. They decide which projects to support.",
+      "Content is the main reason people subscribe. Her choices affect what members watch. Strong titles help keep them on the service."
+    ]
+  },
+  {
+    "id": "p4-details",
+    "company": "netflix",
+    "answers": [
+      "Spence Neumann",
+      "Chief Financial Officer",
+      "Spence manages the company's finances. His work includes budgets and planning. He also helps explain results to investors.",
+      "Netflix spends a large amount on content. He helps make sure that spending fits the company's plans. This supports long-term growth."
+    ]
+  },
+  {
+    "id": "p5-details",
+    "company": "netflix",
+    "answers": [
+      "Elizabeth Stone",
+      "Chief Product and Technology Officer",
+      "Elizabeth leads technology and product work. Her teams build the app and its features. They also work on personal suggestions.",
+      "Members need an app that is easy to use. Good suggestions help them find something to watch. Her work supports both goals."
+    ]
+  },
+  {
+    "id": "p6-details",
+    "company": "hbo",
+    "answers": [
+      "Casey Bloys",
+      "Co-Chair and Chief Content Officer, Skydance streaming",
+      "Casey oversees streaming programming at Skydance. This includes HBO Max and Paramount+. He also handles strategy and operations.",
+      "He has guided many well-known HBO shows. His experience helps keep quality high after the merger. His choices shape what viewers see."
+    ]
+  },
+  {
+    "id": "p7-details",
+    "company": "hbo",
+    "answers": [
+      "JB Perrette",
+      "Co-Chair and Chief Business Officer",
+      "JB handles the business side of streaming and TV. He works closely with the content leaders. His role covers both Skydance divisions.",
+      "He led the worldwide rollout of HBO Max. That experience helps the service grow in more places. His work also supports how it earns money."
+    ]
+  },
+  {
+    "id": "p8-details",
+    "company": "hbo",
+    "answers": [
+      "David Ellison",
+      "Chairman and CEO of Skydance",
+      "David leads Skydance as its chairman. The company now owns HBO Max and Paramount+. He guides its overall direction.",
+      "He leads the company through the merger. His decisions can affect spending and strategy. That will shape the future of HBO Max."
+    ]
+  },
+  {
+    "id": "p9-details",
+    "company": "hbo",
+    "answers": [
+      "Ynon Kreiz",
+      "Co-CEO of Skydance",
+      "Ynon shares the chief executive job at Skydance. He helps run the parent company. He works with David Ellison and other leaders.",
+      "A merger brings many big decisions. He helps bring the two businesses together. This affects how HBO Max is supported."
+    ]
+  },
+  {
+    "id": "p10-details",
+    "company": "hbo",
+    "answers": [
+      "James Gunn",
+      "Co-Chairman of DC Studios",
+      "James co-leads DC Studios with Peter Safran. He plans DC movies and shows. He is also a writer and director.",
+      "DC stories are a big draw for HBO Max. He created the series Peacemaker. His plans help connect DC projects."
+    ]
+  }
+]

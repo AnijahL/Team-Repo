@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "n1-details",
+    "company": "netflix",
+    "answers": [
+      "Profiles",
+      "Profiles are separate viewing spaces on one account. Each person gets their own watch history and list. Parents can also set up a profile for kids.",
+      "This keeps each viewer's picks personal. People can find something they like faster. That gives the household a reason to keep the account.",
+      "HBO Max also has profiles. Netflix is especially well known for its personal suggestions. Those suggestions change based on what each profile watches."
+    ]
+  },
+  {
+    "id": "n2-details",
+    "company": "netflix",
+    "answers": [
+      "Downloads",
+      "Downloads let members save titles to a phone or tablet. Saved titles can be watched without the internet. Some titles may not be available to download.",
+      "This makes Netflix useful on flights and road trips. Members can keep watching with a weak connection. It adds value to the subscription.",
+      "Netflix includes downloads on its ad plan. HBO Max does not include them on its ad plan. HBO Max does offer downloads on its higher plans."
+    ]
+  },
+  {
+    "id": "n3-details",
+    "company": "netflix",
+    "answers": [
+      "Top 10 list",
+      "The Top 10 list ranks popular titles. It is shown inside the app. The list changes as viewing habits change.",
+      "It shows members what others are watching. It can make choosing a title easier. It also gives popular shows even more attention.",
+      "It gives a quick view of what is popular. Viewers do not have to search through the whole catalog. It is one of the easiest ways to find a new show."
+    ]
+  },
+  {
+    "id": "n4-details",
+    "company": "netflix",
+    "answers": [
+      "Squid Game",
+      "Squid Game is a survival thriller from South Korea. Players compete in children's games with deadly stakes. It first came out in 2021.",
+      "The show became a worldwide hit. It drew attention to Netflix in many countries. It also encouraged interest in other Korean shows.",
+      "It showed that a non-English series can reach a huge audience. Its images and games became easy to recognize. Few streaming shows have had that kind of reach."
+    ]
+  },
+  {
+    "id": "n5-details",
+    "company": "netflix",
+    "answers": [
+      "Stranger Things",
+      "Stranger Things is a science fiction series. It follows a group of kids facing strange events in their town. The story is set in the 1980s.",
+      "It became one of Netflix's best-known shows. New seasons brought fans back to the service. It also led to merchandise and live experiences.",
+      "Its mix of mystery and friendship appeals to many ages. The characters grew up along with the audience. That built a very loyal fan base."
+    ]
+  },
+  {
+    "id": "h1-details",
+    "company": "hbo",
+    "answers": [
+      "Game of Thrones",
+      "Game of Thrones is a fantasy drama. It is based on books by George R. R. Martin. It follows families fighting for power.",
+      "The show attracted viewers to HBO for eight seasons. It created a large and active fan base. Its success led to spin-off series.",
+      "It won many Emmy awards. Its large battles and detailed world set it apart. It became a major part of pop culture."
+    ]
+  },
+  {
+    "id": "h2-details",
+    "company": "hbo",
+    "answers": [
+      "The Last of Us",
+      "The Last of Us is a drama based on a video game. It follows Joel and Ellie in a world changed by an outbreak. The story focuses on survival and family.",
+      "It brought in both gamers and new viewers. Its success added to HBO's reputation for strong dramas. It gave fans a reason to subscribe.",
+      "Many game adaptations have struggled. This one was praised for its acting and writing. It works even for people who never played the game."
+    ]
+  },
+  {
+    "id": "h3-details",
+    "company": "hbo",
+    "answers": [
+      "The Sopranos",
+      "The Sopranos is a crime drama. It follows mob boss Tony Soprano and his family life. It first aired in 1999.",
+      "The show helped build HBO's name for quality. It drew many subscribers during its run. People still stream it today.",
+      "It is often ranked among the best TV shows ever. Its complex main character influenced later dramas. That history is hard for newer services to match."
+    ]
+  },
+  {
+    "id": "h4-details",
+    "company": "hbo",
+    "answers": [
+      "House of the Dragon",
+      "House of the Dragon is a prequel to Game of Thrones. It follows the Targaryen family. It takes place long before the original story.",
+      "It brings fans of the original series back. It keeps a popular fantasy world going. New seasons give viewers a reason to stay.",
+      "It starts with a world many viewers already know. New viewers can still follow it on its own. Its large production makes it stand out."
+    ]
+  },
+  {
+    "id": "h5-details",
+    "company": "hbo",
+    "answers": [
+      "The White Lotus",
+      "The White Lotus is a drama set at luxury resorts. It mixes comedy, mystery, and tense relationships. Each season follows a new group.",
+      "New seasons get people talking. The show has won several awards. That attention helps bring viewers to HBO Max.",
+      "The new setting and cast keep it fresh. Each season can be enjoyed by itself. It also offers sharp social humor."
+    ]
+  }
+]
