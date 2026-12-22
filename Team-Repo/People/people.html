@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="people.css">
+</head>
+<body>
+<nav>
+    <div class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="../Facts/facts.html">Facts</a>
+        <a href="../People/people.html">People</a>
+        <a href="../Products/products.html">Products</a>
+        <a href="../Compare/compare.html">Comparison</a>
+    </div>
+</nav>
+<div id="title-box">
+    <h1 id="title">Top 5 People in Each Company</h1>
+</div>
+
+<div id="people-container">
+    <div id="people-nav">
+        <button class="people-info" class="people-option-netflix" id="spaceing" onclick="handle_click('person1')">Netflix Person #1</button>
+        <button class="people-info" class="people-option-netflix" onClick="handle_click('person2')">Netflix Person #2</button>
+        <button class="people-info" class="people-option-netflix" onClick="handle_click('person3')">Netflix Person #3</button>
+        <button class="people-info" class="people-option-netflix" onClick="handle_click('person4')">Netflix Person #4</button>
+        <button class="people-info" class="people-option-netflix" onClick="handle_click('person5')">Netflix Person #5</button>
+        <button class="people-info" class="people-option-hbo" onClick="handle_click('person6')">HBO Max Person #1</button>
+        <button class="people-info" class="people-option-hbo" onClick="handle_click('person7')">HBO Max Person #2</button>
+        <button class="people-info" class="people-option-hbo" onClick="handle_click('person8')">HBO Max Person #3</button>
+        <button class="people-info" class="people-option-hbo" onClick="handle_click('person9')">HBO Max Person #4</button>
+        <button class="people-info" class="people-option-hbo" onClick="handle_click('person10')">HBO Max Person #5</button>
+    </div>
+    
+
+    <div class="people-info">
+        <h2 id="people-title"></h2>
+    </div>
+
+
+    <div id="people-info">
+
+        <div id="title-container">
+            <div id="title-box">
+                <h1 id="title">Pick a person</h1>
+            </div>
+            <div id="title">
+                <div id="title">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="p1-container">
+            <div id="title-box">
+                <h1 id="title">Netflix Person #1</h1>
+            </div>
+            <div id="p1-holder">
+                <div id="p1-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p2-info">
+            <div id="title-box">
+                <h1 id="title">Netflix Person #2</h1>
+            </div>
+            <div id="p2-holder">
+                <div id="p2-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p3-container">
+            <div id="title-box">
+                <h1 id="title">Netflix Person #3</h1>
+            </div>
+            <div id="p3-holder">
+                <div id="p3-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p4-info">
+            <div id="title-box">
+                <h1 id="title">Netflix Person #4</h1>
+            </div>
+            <div id="p4-holder">
+                <div id="p4-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p5-container">
+            <div id="title-box">
+                <h1 id="title">Netflix Person #5</h1>
+            </div>
+            <div id="p5-holder">
+                <div id="p5-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p6-info">
+            <div id="title-box">
+                <h1 id="title">HBO Max Person #1</h1>
+            </div>
+            <div id="p6-holder">
+                <div id="p6-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p7-container">
+            <div id="title-box">
+                <h1 id="title">HBO Max Person #2</h1>
+            </div>
+            <div id="p7-holder">
+                <div id="p7-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p8-info">
+            <div id="title-box">
+                <h1 id="title">HBO Max Person #3</h1>
+            </div>
+            <div id="p8-holder">
+                <div id="p8-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="p9-container">
+            <div id="title-box">
+                <h1 id="title">HBO Max Person #4</h1>
+            </div>
+            <div id="p9-holder">
+                <div id="p9-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+        <div id="p10-info">
+            <div id="title-box">
+                <h1 id="title">HBO Max Person #5</h1>
+            </div>
+            <div id="p10-holder">
+                <div id="p10-details">
+                    <h1>Name</h1>
+                    <h1>Job title</h1>
+                    <h1>What they do for the company</h1>
+                    <h1>Why they are important</h1>
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </div>
+
+<script src="people.js"></script>
+</body>
+</html>

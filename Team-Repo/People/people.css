@@ -1,0 +1,174 @@
+nav{
+    display: flex; 
+    text-align: center;
+    background-color: #1C1C1C
+;
+    padding: 1px 20px;
+    position: sticky;
+    top: 1px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border: 2.5px solid #333333;
+    z-index: 800;
+
+}
+/* #054087 */
+
+nav ul{
+    padding: 5px;
+}
+nav a{
+    padding: 10px 30px;
+    text-decoration: none;
+    color: #f4f3f3;
+    font-size: 70%;
+    font-weight: bolder;
+}
+
+
+nav a:hover{
+    padding: 3px 5px;
+    font-weight: bolder;
+    border-radius: 22% / 50%;
+    opacity: 0.9;
+    border: 2.5px solid black;
+}
+
+
+.main-nav{
+    width: 100%; 
+    display: flex; 
+    align-items: center ;  
+    justify-content: center;
+    font-size: 30px;
+}
+
+
+body{
+    background-color: #000000;
+}
+
+/* nav end */
+
+/* title */
+#title-box{
+    display: flex;
+    justify-content: center;
+}
+#title{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-left: 3%;
+    padding-top: 50% 0%;
+    font-size: 590%;  
+    width: 80%;
+    color: #f4f3f3;
+    border-bottom: 4px solid #f4f3f3;
+
+}
+
+#people-nav{
+    background-color: #054087;
+    width: 280px;
+    height: 900px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 1000px;
+    margin-top: 180px;
+    border-bottom-right-radius: 40px;
+    border-top-right-radius: 40px;
+    margin-left: 20px;
+}
+
+#spaceing{
+    margin-top: 20px;
+}
+
+
+#people-nav button{
+    color: #f4f3f3;
+    text-decoration: none;
+    padding: 12px 9px;
+    background-color: #111010;
+    border-radius: 25px;
+    width: 250px;
+    font-size: 35px;
+}
+
+#people-container{
+    display: flex;
+    justify-content: center;
+    gap: 100px;   
+    align-items: center;   
+     
+}
+
+
+
+/* title */
+#title-box h1{
+    color: #f4f3f3;
+}
+
+#people-container{
+    align-items: flex-start;
+    gap: 50px;
+}
+
+#people-nav{
+    background-color: #1C1C1C;
+    margin-bottom: 40px;
+    margin-top: 50px;
+    height: fit-content;
+    padding-bottom: 20px;
+}
+
+#people-nav button{
+    font-size: 20px;
+}
+
+div.people-info{
+    display: none;
+}
+
+#people-info{
+    width: 900px;
+    min-height: 900px;
+    background-color: #1C1C1C;
+    border-radius: 60px;
+}
+
+#people-info #title{
+    display: block;
+    width: 100%;
+    margin: 0;
+    font-size: 70px;
+    border-bottom: none;
+    text-align: center;
+}
+
+
+
+[id$="-details"] h1{
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f8f4f4;
+    color: #000000;
+    border-radius: 30px;
+    font-size: 22px;
+    text-align: center;
+}
+[id$="-details"] p{
+    font-size: 18px;
+}
+.netflix{
+    color: #9A1001;
+}
+.hbo{
+    color: #340E71;
+}

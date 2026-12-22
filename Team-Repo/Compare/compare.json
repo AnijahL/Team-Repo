@@ -1,0 +1,193 @@
+
+{
+  "price": [
+    {
+      "topic": "Plan with ads",
+      "netflix": "$8.99 a month.",
+      "hbo": "$10.99 a month.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Standard plan",
+      "netflix": "$19.99 a month with no ads.",
+      "hbo": "$18.49 a month, with ads only on some live content.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Premium plan",
+      "netflix": "$26.99 a month.",
+      "hbo": "$22.99 a month.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Yearly option",
+      "netflix": "No yearly plan. You pay month to month.",
+      "hbo": "Yearly plans cost less than paying monthly.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Bundles",
+      "netflix": "Some phone and internet companies include it.",
+      "hbo": "Can be bundled with Disney+ and Hulu.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Extra member",
+      "netflix": "Add someone outside your home for $7.99 or $9.99.",
+      "hbo": "No matching add-on listed in this comparison.",
+      "better": "Netflix"
+    }
+  ],
+  "video": [
+    {
+      "topic": "4K video",
+      "netflix": "Only on Premium.",
+      "hbo": "Only on Premium, for select titles.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Screens at once",
+      "netflix": "2 on lower plans, 4 on Premium.",
+      "hbo": "2 on lower plans, 4 on Premium (2 for sports).",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Downloads",
+      "netflix": "2 devices on lower plans, 6 on Premium.",
+      "hbo": "30 downloads on Standard, 100 on Premium.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Downloads with ads",
+      "netflix": "Included on the ad plan.",
+      "hbo": "Not included on the ad plan.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Sound",
+      "netflix": "Spatial audio on Premium.",
+      "hbo": "Dolby Atmos on Premium, for select titles.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Premium value",
+      "netflix": "4K and 4 screens for $26.99.",
+      "hbo": "4K and 4 screens for $22.99.",
+      "better": "HBO Max"
+    }
+  ],
+  "features": [
+    {
+      "topic": "Games",
+      "netflix": "Games are included with every plan.",
+      "hbo": "Games are not a main part of the service.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Profiles",
+      "netflix": "Separate profiles with personal suggestions.",
+      "hbo": "Separate profiles for each viewer.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Kids",
+      "netflix": "Kids profiles with parental controls.",
+      "hbo": "Kids profiles with parental controls.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Finding shows",
+      "netflix": "Well known for personalized suggestions.",
+      "hbo": "Groups shows by brand, such as HBO and DC.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Languages",
+      "netflix": "Offers many subtitle and dubbing choices.",
+      "hbo": "Offers fewer choices on many titles.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Live sports",
+      "netflix": "Streams select live events.",
+      "hbo": "Live sports on Standard and Premium.",
+      "better": "HBO Max"
+    }
+  ],
+  "shows": [
+    {
+      "topic": "Hit drama",
+      "netflix": "Stranger Things is one of its biggest hits.",
+      "hbo": "Succession won many major awards.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Fantasy",
+      "netflix": "The Witcher is a popular fantasy series.",
+      "hbo": "Game of Thrones and House of the Dragon lead the way.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Global hits",
+      "netflix": "Squid Game became a worldwide hit.",
+      "hbo": "The White Lotus draws a large audience.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Animation",
+      "netflix": "KPop Demon Hunters was a huge movie.",
+      "hbo": "Rick and Morty is a popular choice.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Big movies",
+      "netflix": "Focuses on its own original movies.",
+      "hbo": "Carries many Warner Bros. movies.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Variety",
+      "netflix": "Releases a very large number of new titles.",
+      "hbo": "Releases fewer titles with a focus on quality.",
+      "better": "Netflix"
+    }
+  ],
+  "company": [
+    {
+      "topic": "Founded",
+      "netflix": "Started in 1997 as a DVD rental company.",
+      "hbo": "HBO started in 1972 as a cable channel.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Streaming start",
+      "netflix": "Began streaming in 2007.",
+      "hbo": "HBO Max launched in 2020.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "Headquarters",
+      "netflix": "Based in Los Gatos, California.",
+      "hbo": "Based in New York City.",
+      "better": "Netflix"
+    },
+    {
+      "topic": "First steps",
+      "netflix": "Mailed DVDs to customers.",
+      "hbo": "Showed movies and events on cable TV.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Original content",
+      "netflix": "House of Cards in 2013 was an early hit.",
+      "hbo": "Made originals decades earlier, such as The Sopranos.",
+      "better": "HBO Max"
+    },
+    {
+      "topic": "Worldwide reach",
+      "netflix": "Available in over 190 countries.",
+      "hbo": "Available in fewer countries.",
+      "better": "Netflix"
+    }
+  ]
+}
